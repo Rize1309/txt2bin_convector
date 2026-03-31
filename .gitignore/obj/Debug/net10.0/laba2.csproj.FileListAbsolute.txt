@@ -1,0 +1,14 @@
+D:\study\C#\laba2\bin\Debug\net10.0\laba2.exe
+D:\study\C#\laba2\bin\Debug\net10.0\laba2.deps.json
+D:\study\C#\laba2\bin\Debug\net10.0\laba2.runtimeconfig.json
+D:\study\C#\laba2\bin\Debug\net10.0\laba2.dll
+D:\study\C#\laba2\bin\Debug\net10.0\laba2.pdb
+D:\study\C#\laba2\obj\Debug\net10.0\laba2.GeneratedMSBuildEditorConfig.editorconfig
+D:\study\C#\laba2\obj\Debug\net10.0\laba2.AssemblyInfoInputs.cache
+D:\study\C#\laba2\obj\Debug\net10.0\laba2.AssemblyInfo.cs
+D:\study\C#\laba2\obj\Debug\net10.0\laba2.csproj.CoreCompileInputs.cache
+D:\study\C#\laba2\obj\Debug\net10.0\laba2.dll
+D:\study\C#\laba2\obj\Debug\net10.0\refint\laba2.dll
+D:\study\C#\laba2\obj\Debug\net10.0\laba2.pdb
+D:\study\C#\laba2\obj\Debug\net10.0\laba2.genruntimeconfig.cache
+D:\study\C#\laba2\obj\Debug\net10.0\ref\laba2.dll
